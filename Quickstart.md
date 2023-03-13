@@ -1,4 +1,4 @@
-# Quickstart: Deploying TES on Azure
+# Deploying TES on Azure
 The TES deployer (deploy-tes-on-azure) is available for Linux, macOS, and Windows.  It requires Helm to be installed and the Helm binary path specified on the command line.  When complete, TES will be available via an https endpoint using a free Let's Encrypt SSL certificate secured with Basic Authentication.  
 
 1.  Install Helm: https://helm.sh/docs/intro/install/
