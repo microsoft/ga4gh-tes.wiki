@@ -1,1 +1,15 @@
-Welcome to the ga4gh-tes wiki!
+# Quickstart: Deploying TES on Azure
+The TES deployer (deploy-tes-on-azure) is available for Linux, macOS, and Windows.  It requires Helm to be installed and the Helm binary path specified on the command line.  When complete, TES will be available via an https endpoint using a free Let's Encrypt SSL certificate secured with Basic Authentication.  
+
+1.  Install Helm: https://helm.sh/docs/intro/install/
+2.  Download and run the deployer:
+
+### Linux
+deploy-tes-on-azure-linux --subscriptionid aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee --regionname southcentralus --mainidentifierprefix example --helmbinarypath /usr/local/bin/helm --enableingress true --letsencryptemail example@example.com
+
+### Windows
+deploy-tes-on-azure-win.exe --subscriptionid aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee --regionname southcentralus --mainidentifierprefix example --helmbinarypath C:\ProgramData\chocolatey\bin\helm.exe --enableingress true --letsencryptemail example@example.com
+
+### macOS
+deploy-tes-on-azure-osx.app --subscriptionid aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee --regionname southcentralus --mainidentifierprefix example --helmbinarypath /usr/local/bin/helm --enableingress true --letsencryptemail example@example.com
+
