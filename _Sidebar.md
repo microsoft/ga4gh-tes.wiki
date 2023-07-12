@@ -11,6 +11,7 @@ To search, expand the Pages section above.
 <summary>Getting Started</summary>
 
 * [**Quickstart**][quickstart]
+* [**Building the Deployment Executable Yourself**][build executable]
 </details>
 
 <details>
@@ -29,6 +30,7 @@ To search, expand the Pages section above.
 
 [//]: <> (Getting Started)
 [quickstart]: https://github.com/microsoft/ga4gh-tes/wiki/Quickstart
+[build executable]: https://github.com/microsoft/CromwellOnAzure/wiki/Building-the-Deployment-Executable-Yourself
 
 [//]: <> (FAQ)
 [task scheduling]: https://github.com/microsoft/ga4gh-tes/wiki/Task-Batch-Scheduling
