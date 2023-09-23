@@ -3,7 +3,7 @@ The TES deployer (deploy-tes-on-azure) is available for Linux, macOS, and Window
 
 1.  [Install the AZ cli](https://learn.microsoft.com/en-us/cli/azure/), then run `az login`
 2.  [Install Helm](https://helm.sh/docs/intro/install/)
-3.  Download and run the deployer:
+3.  Download the latest deployer from the [Releases page](https://github.com/microsoft/ga4gh-tes/releases) and execute it:
 
 ### Linux
 `deploy-tes-on-azure-linux --subscriptionid aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee --regionname southcentralus --mainidentifierprefix example --helmbinarypath /usr/local/bin/helm --enableingress true --letsencryptemail example@example.com`
