@@ -1,5 +1,3 @@
-# New versioning policy as of 5.0.0
-
 This project intends to follow the following versioning strategy:
 Given a version number MAJOR.MINOR.PATCH.BUILD, increment the:
 
