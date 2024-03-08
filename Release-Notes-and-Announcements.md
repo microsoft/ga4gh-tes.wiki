@@ -3,4 +3,4 @@
 ## Release Notes
 * [5.2.3 (latest release)][5.2.3]
 
-[5.2.3]: https://github.com/microsoft/CromwellOnAzure/wiki/5.2.3-Release-Notes
+[5.2.3]: https://github.com/microsoft/ga4gh-tes/wiki/5.2.3-Release-Notes
