@@ -21,6 +21,15 @@ To search, expand the Pages section above.
 * [**Miscellaneous**][misc]
 </details>
 
+<details>
+<summary>Getting Started with submitting tasks with TES on Azure</summary>
+
+* [**Quickstart Tutorial**][quickstart tutorial]
+
+</details>
+
+
+
 
 [//]: <> (Links in order referenced in menu please)
 [home]: https://github.com/microsoft/ga4gh-tes/wiki
@@ -35,3 +44,7 @@ To search, expand the Pages section above.
 [//]: <> (FAQ)
 [task scheduling]: https://github.com/microsoft/ga4gh-tes/wiki/Task-Batch-Scheduling
 [misc]: https://github.com/microsoft/ga4gh-tes/wiki/Miscellaneous
+
+[//]: <> (Tutorial)
+[quickstart tutorial]: https://github.com/microsoft/ga4gh-tes/wiki/Working-with-GA4GH-TES-API:-A-Quick-Tutorial
+
