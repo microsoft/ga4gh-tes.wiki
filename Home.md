@@ -7,6 +7,6 @@ If you add a page to this wiki, please make sure to manually update the sidebar,
 ### [Getting Started](https://github.com/microsoft/ga4gh-tes/wiki/Getting-Started)
 ### [FAQ and Troubleshooting](https://github.com/microsoft/ga4gh-tes/wiki/FAQ-And-Troubleshooting)
 ### [Developer guidance and troubleshooting](https://github.com/microsoft/ga4gh-tes/wiki/Developer-guidance-and-troubleshooting)
-### [Getting Started with TES on Azure](https://github.com/microsoft/ga4gh-tes/wiki/Getting-Started-with-TES-on-Azure)
+### [Submitting tasks to TES on Azure](https://github.com/microsoft/ga4gh-tes/wiki/Getting-Started-with-TES-on-Azure)
 
 _Note that the [CromwellOnAzure](https://github.com/microsoft/CromwellOnAzure) project includes this project, so many of the items in that project's [wiki](https://github.com/microsoft/CromwellOnAzure/wiki) apply to this project as well._
