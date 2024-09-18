@@ -22,7 +22,7 @@ To search, expand the Pages section above.
 </details>
 
 <details>
-<summary>Getting Started with submitting tasks with TES on Azure</summary>
+<summary>Submitting tasks to TES on Azure</summary>
 
 * [**Quickstart Tutorial**][quickstart tutorial]
 
