@@ -46,5 +46,5 @@ To search, expand the Pages section above.
 [misc]: https://github.com/microsoft/ga4gh-tes/wiki/Miscellaneous
 
 [//]: <> (Tutorial)
-[quickstart tutorial]: https://github.com/microsoft/ga4gh-tes/wiki/Working-with-GA4GH-TES-API:-A-Quick-Tutorial
+[quickstart tutorial]: https://github.com/microsoft/ga4gh-tes/wiki/A-Quick-Tutorial:-Working-with-GA4GH-TES-API
 
