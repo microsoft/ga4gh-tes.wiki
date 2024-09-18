@@ -1,4 +1,4 @@
-# Getting Started with TES on Azure Landing Papge
+# Getting Started with TES on Azure Landing Page
 
 #### Resources to get your submitting TES jobs on Azure
 * [**Quickstart Tutorial**][quickstart]
