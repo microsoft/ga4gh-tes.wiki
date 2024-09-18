@@ -1,5 +1,3 @@
-# Working with GA4GH TES API: A Quick Tutorial
-
 The **GA4GH Task Execution Service (TES)** API is a standardized interface for executing and managing computational tasks on various computing environments. This tutorial provides a simple guide to help you get started with the TES API, including how to create, submit, and manage tasks.
 
 ## Prerequisites
