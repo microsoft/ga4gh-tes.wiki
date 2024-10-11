@@ -4,7 +4,7 @@ To search, expand the Pages section above.
 <details>
 <summary>Release Notes and Announcements</summary> 
 
- * [**5.4.3 LATEST**][5.4.3]
+ * [**5.4.5 LATEST**][5.4.5]
 </details>
 
 <details>
@@ -35,7 +35,7 @@ To search, expand the Pages section above.
 [home]: https://github.com/microsoft/ga4gh-tes/wiki
 
 [//]: <> (Releases)
-[5.4.3]: https://github.com/microsoft/ga4gh-tes/wiki/5.4.3-Release-notes
+[5.4.5]: https://github.com/microsoft/ga4gh-tes/wiki/5.4.5-Release-notes
 
 [//]: <> (Getting Started)
 [quickstart]: https://github.com/microsoft/ga4gh-tes/wiki/Quickstart
