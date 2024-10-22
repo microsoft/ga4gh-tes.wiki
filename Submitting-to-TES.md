@@ -30,6 +30,13 @@ This page highlights examples from the GA4GH-TES repository, demonstrating how t
      - Ideal for complex, multi-step workflows in scientific computing.
      - Enables execution of containerized tasks through TES.
 
+## 4.  **TES with C# (TES SDK)**
+   - **Description**: This example demonstrates how to use the TES SDK for C# to interact with the TES API. It showcases how to submit and manage tasks, including downloading outputs to Azure Blob Storage. This example is designed for developers familiar with C# and Azure.
+   - **Key Features**:
+     - Using TES SDK for C# to submit tasks.
+     - Azure Blob Storage integration for handling task outputs.
+     - Suitable for developers working in .NET environments.
+
 ---
 
 ### Why These Examples?
@@ -39,5 +46,6 @@ These examples highlight the versatility of TES and the variety of ways it can b
 - **cURL**: For manual, quick interactions with TES APIs, ideal for testing and learning.
 - **Python (py-tes)**: For developers automating task submissions in Python scripts.
 - **Nextflow**: For large-scale, complex workflows requiring distributed execution in scientific or data-intensive environments.
+- **C# (TES SDK)**: For developers in .NET ecosystems, focusing on automating and managing tasks in TES with Azure integration.
 
 Explore these examples to get started with TES and find the method that best suits your use case!
