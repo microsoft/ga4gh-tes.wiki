@@ -31,7 +31,9 @@ This page highlights examples from the GA4GH-TES repository, demonstrating how t
      - Enables execution of containerized tasks through TES.
 
 ## 4.  **TES with C# (TES SDK)**
+
    - **Description**: This example demonstrates how to use the TES SDK for C# to interact with the TES API. It showcases how to submit and manage tasks, including downloading outputs to Azure Blob Storage. This example is designed for developers familiar with C# and Azure.
+   - **Link**: [TES with C# - README](https://github.com/microsoft/ga4gh-tes/blob/main/examples/csharp/README.md)
    - **Key Features**:
      - Using TES SDK for C# to submit tasks.
      - Azure Blob Storage integration for handling task outputs.
