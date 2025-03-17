@@ -14,4 +14,4 @@ The TES deployer (deploy-tes-on-azure) is available for Linux, macOS, and Window
 ### macOS
 `deploy-tes-on-azure-osx.app --subscriptionid aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee --regionname southcentralus --mainidentifierprefix example --helmbinarypath /usr/local/bin/helm --enableingress true --letsencryptemail example@example.com`
 
-For more information on command line options visit [TES CLI Options](https://github.com/microsoft/ga4gh-tes/wiki/TES-CLI-Options)
+For more information on command line options visit [TES CLI Options](https://github.com/microsoft/ga4gh-tes/wiki/TES-CLI-Options).
